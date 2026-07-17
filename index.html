@@ -4,23 +4,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Modern Web Dev</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen font-sans">
 
-    <header>
-        <nav>
-            <a href="#">Home</a>
-            <a href="#">About</a>
-        </nav>
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-200">
+        <div class="max-w-4xl mx-auto px-4 py-4 flex justify-between items-center">
+            <span class="text-xl font-bold text-blue-600">DevSimple</span>
+            <nav class="flex gap-4 text-sm font-medium">
+                <a href="#" class="hover:text-blue-600">Home</a>
+                <a href="#" class="hover:text-blue-600">About</a>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <h1>Modern Web Development</h1>
-        <p>Modern web development focuses on creating web applications that look good and load fast.</p>
+    <!-- Main Content -->
+    <main class="flex-grow max-w-4xl mx-auto px-4 py-12">
+        <h1 class="text-3xl font-extrabold text-gray-900 mb-4">
+            Modern Web Development
+        </h1>
+        <p class="text-gray-600 text-lg leading-relaxed max-w-2xl">
+            Modern web development is all about speed, simplicity, and responsiveness. By using utility-first CSS frameworks like Tailwind and optimized building blocks, developers can create clean, fast interfaces that adapt beautifully to any screen size.
+        </p>
     </main>
 
-    <footer>
-        <p>&copy; 2026 DevSimple</p>
+    <!-- Footer -->
+    <footer class="bg-gray-100 text-gray-500 py-6 text-sm border-t border-gray-200">
+        <div class="max-w-4xl mx-auto px-4 flex justify-between items-center">
+            <p>&copy; 2026 DevSimple.</p>
+            <p>Built with Tailwind CSS</p>
+        </div>
     </footer>
 
 </body>
